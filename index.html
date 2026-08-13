@@ -551,7 +551,6 @@ function applyFilters(){
   const totalCostUsd = statsFiltered.reduce((s,f) => s + (f.costUsd || 0), 0);
   document.getElementById('statCostUsd').textContent = fmtMoney(totalCostUsd);
 
-  renderBars(statsFiltered, 'work', 'barsWork', 10);
   renderBars(statsFiltered, 'budget', 'barsBudget', 10);
 
   if (filtered.length){
